@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Iyad ACHI (Communication & Média)</title>
+  <style>
+    :root{
+      --bg:#0a0d14;
+      --card:#131826;
+      --ink:#f8f9fa;
+      --muted:#b0b6c4;
+      --accent:#ff4655;
+      --accent-2:#1da1f2;
+      --accent-3:#ffcc00;
+      --shadow:0 8px 24px rgba(0,0,0,.3);
+    }
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height:1.6;
+    }
+    .container{
+      max-width:1000px;
+      margin: 0 auto;
+      padding:20px;
+      display:grid;
+      grid-template-columns:280px 1fr;
+      gap:20px;
+    }
+    header{
+      background:linear-gradient(180deg, rgba(255,70,85,.15), rgba(29,161,242,.1)), var(--card);
+      padding:24px;
+      border-radius:18px;
+      box-shadow:var(--shadow);
+      position:sticky;top:20px;align-self:start;
+    }
+    header h1{margin:0;font-size:26px;line-height:1.2}
+    header h1 strong{color:var(--accent)}
+    header .subtitle{margin:6px 0 12px;color:var(--muted);font-size:14px}
+    .contact{display:grid;gap:8px;font-size:14px;margin-top:10px}
+    .contact span{display:flex;align-items:center;gap:8px}
+    .social{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+    .social span{background:var(--card);padding:6px 10px;border-radius:8px;font-size:12px}
+    section{
+      background: var(--card);
+      border-radius:18px;
+      padding:20px;
+      margin-bottom:20px;
+      box-shadow:var(--shadow);
+    }
+    section h2{
+      margin-top:0;
+      font-size:18px;
+      border-bottom:2px solid var(--accent);
+      padding-bottom:6px;
+      margin-bottom:12px;
+    }
+    .timeline{display:grid;gap:14px}
+    .item{}
+    .item time{color:var(--accent-3);font-size:13px;font-weight:600}
+    .item .where{font-weight:700}
+    .item .role{color:var(--ink)}
+    .item .details{color:var(--muted);font-size:14px;margin:4px 0}
+    ul{margin:4px 0 0 18px;padding:0}
+    ul li{margin:2px 0}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,.05);padding:6px 10px;border-radius:999px;font-size:13px}
+    footer{text-align:center;color:var(--muted);font-size:13px;margin:20px 0}
+    @media(max-width:820px){
+      .container{grid-template-columns:1fr}
+      header{position:relative;top:auto}
+    }
+    @media print{
+      body{background:#fff;color:#000}
+      header,section{box-shadow:none;background:#fff}
+      .item time{color:#000}
+      footer{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Iyad <strong>ACHI</strong></h1>
+      <p class="subtitle">Alternant Communication & Création de contenu</p>
+      <div class="contact">
+        <span>📱 +33 6 37 61 80 50</span>
+        <span>✉️ iyad.achipro@gmail.com</span>
+        <span>📍 Région parisienne</span>
+      </div>
+      <div class="social">
+        <span>⚽ Football</span>
+        <span>🎥 Audiovisuel</span>
+        <span>💻 Digital</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>🎯 Objectif</h2>
+        <p>Passionné de <strong>football</strong> et de <strong>communication digitale</strong>, je recherche une alternance chez <strong>Zack Nani Prod</strong> pour contribuer à la gestion des réseaux sociaux, la création de contenus audiovisuels et la valorisation de projets autour du football.</p>
+      </section>
+
+      <section>
+        <h2>💼 Expériences</h2>
+        <div class="timeline">
+          <div class="item">
+            <time>2024 → présent</time>
+            <div class="where">Paris Saint-Germain</div>
+            <div class="role">Accueil & orientation du public</div>
+            <div class="details">Expérience directe dans l’univers du football professionnel : gestion des flux, communication avec les supporters et adaptation dans un environnement dynamique.</div>
+          </div>
+          <div class="item">
+            <time>2025 · 2 mois</time>
+            <div class="where">Kodamer</div>
+            <div class="role">Stagiaire Développeur Web</div>
+            <div class="details">Contribution à la communication digitale via l’intégration d’interfaces et la collaboration sur projets web.</div>
+          </div>
+          <div class="item">
+            <time>2023 (2 sem.)</time>
+            <div class="where">AFREP</div>
+            <div class="role">Assistant en prototypage 3D & numérique</div>
+            <div class="details">Travail sur supports numériques et créatifs ; développement de compétences en outils techniques et visuels.</div>
+          </div>
+          <div class="item">
+            <time>2022 (2 sem.)</time>
+            <div class="where">Mairie d’Orly</div>
+            <div class="role">Assistant communication / projets</div>
+            <div class="details">Participation à des projets pluridisciplinaires et contribution à des supports de communication publique.</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>🧰 Compétences</h2>
+        <div class="skills">
+          <span class="skill">Adobe (Photoshop, Premiere Pro)</span>
+          <span class="skill">Canva</span>
+          <span class="skill">Montage vidéo & dérushage</span>
+          <span class="skill">Réseaux sociaux (YouTube, X, Insta)</span>
+          <span class="skill">Rédaction digitale</span>
+          <span class="skill">Création de visuels</span>
+          <span class="skill">HTML, CSS (bases)</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>🎓 Formation</h2>
+        <div class="timeline">
+          <div class="item">
+            <time>2024 → 2026</time>
+            <div class="where">UPEC — DEUST Bureautique & Communication Multimédia</div>
+            <div class="details">Design web, graphisme, communication digitale, audiovisuel, multimédia.</div>
+          </div>
+          <div class="item">
+            <time>2023 → 2024</time>
+            <div class="where">Université Paris Cité — DU Paréo</div>
+            <div class="details">Formation pluridisciplinaire (mathématiques, informatique, biologie, communication scientifique).</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>🌍 Langues & Intérêts</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="where">Langues</div>
+            <ul>
+              <li>Français — natif</li>
+              <li>Anglais — B1</li>
+              <li>Italien — A1</li>
+            </ul>
+          </div>
+          <div class="item">
+            <div class="where">Intérêts</div>
+            <ul>
+              <li>Football (PSG 💙, Saudi Pro League, culture foot)</li>
+              <li>Création de contenus digitaux et audiovisuels</li>
+              <li>Lecture & veille médias sportifs</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>© Iyad ACHI · CV Communication & Média</footer>
+</body>
+</html>
